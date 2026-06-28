@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fourmeme — a community-first meme protocol built on BNB Chain." />
+  <title>Fourmeme — Meme Energy on BNB Chain</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="aurora aurora-a" aria-hidden="true"></div>
+  <div class="aurora aurora-b" aria-hidden="true"></div>
+
+  <header class="nav shell">
+    <a class="brand" href="#top" aria-label="Fourmeme home">
+      <span class="brand-mark">4M</span>
+      <span>FOURMEME</span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="#protocol">Protocol</a>
+      <a href="#mechanics">Mechanics</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="wallet-button" id="connectButton" type="button">Connect Wallet</button>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy reveal">
+        <div class="network-pill"><i></i> BUILT ON BNB SMART CHAIN</div>
+        <h1>MEMES MOVE<br><span>AT LIGHT SPEED.</span></h1>
+        <p class="hero-lead">Fourmeme turns internet culture into an open, community-owned protocol — fast, composable and native to BNB Chain.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#protocol">Enter the Protocol <span>↗</span></a>
+          <a class="button button-secondary" href="#mechanics">Explore Mechanics</a>
+        </div>
+        <div class="trust-row">
+          <span><b>BNB</b> Native settlement</span>
+          <span><b>OPEN</b> Verifiable on-chain</span>
+          <span><b>0%</b> Hidden allocation</span>
+        </div>
+      </div>
+
+      <aside class="launch-card reveal" id="protocol">
+        <div class="card-topline"><span>FOURMEME GENESIS</span><span class="live-dot">PRE-LAUNCH</span></div>
+        <div class="planet-wrap" aria-hidden="true">
+          <div class="orbit orbit-one"><i></i></div>
+          <div class="orbit orbit-two"><i></i></div>
+          <div class="planet"><span>4M</span></div>
+        </div>
+        <div class="launch-status">
+          <small>Payment status</small>
+          <strong>BNB payment ready</strong>
+        </div>
+        <div class="meter"><i></i></div>
+        <div class="metric-grid">
+          <div><small>Network</small><b>BNB Chain</b></div>
+          <div><small>Chain ID</small><b>56</b></div>
+          <div><small>Token</small><b>FOUR</b></div>
+          <div><small>Liquidity</small><b>On-chain</b></div>
+        </div>
+        <div class="purchase-box">
+          <label for="bnbAmount">Purchase amount</label>
+          <div class="amount-field"><input id="bnbAmount" type="text" inputmode="decimal" value="0.1" aria-label="BNB amount" /><span>BNB</span></div>
+          <div class="amount-presets" aria-label="Select BNB amount">
+            <button type="button" data-amount="0.1" class="active">0.1</button>
+            <button type="button" data-amount="0.3">0.3</button>
+            <button type="button" data-amount="0.5">0.5</button>
+            <button type="button" data-amount="1">1</button>
+          </div>
+        </div>
+        <button class="launch-button" id="launchButton" type="button">Buy FOUR</button>
+        <p class="launch-note" id="launchNote">Recipient: 0x4184…a305 · Verify the address and amount in your wallet before confirming.</p>
+      </aside>
+    </section>
+
+    <section class="ticker" aria-label="Protocol properties">
+      <div>COMMUNITY FIRST <span>✦</span> BNB NATIVE <span>✦</span> FAIR LAUNCH <span>✦</span> ON-CHAIN CULTURE <span>✦</span> COMMUNITY FIRST <span>✦</span> BNB NATIVE <span>✦</span></div>
+    </section>
+
+    <section class="section shell" id="mechanics">
+      <div class="section-head reveal">
+        <p class="kicker">THE FOURMEME ENGINE</p>
+        <h2>One protocol.<br>Four forces.</h2>
+        <p>Every part of Fourmeme is designed to be legible: what happens, who controls it, and where value moves.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal"><span class="feature-index">01</span><div class="feature-icon">◎</div><h3>Fair Genesis</h3><p>A transparent launch with public parameters and no hidden frontend counters.</p><em>OPEN ENTRY</em></article>
+        <article class="feature-card reveal"><span class="feature-index">02</span><div class="feature-icon">⌁</div><h3>Meme Velocity</h3><p>Fast, low-cost settlement makes participation feel instant on BNB Chain.</p><em>BNB NATIVE</em></article>
+        <article class="feature-card reveal"><span class="feature-index">03</span><div class="feature-icon">◇</div><h3>Community Orbit</h3><p>Protocol identity grows from holders, creators and remixable culture.</p><em>COMPOSABLE</em></article>
+        <article class="feature-card reveal"><span class="feature-index">04</span><div class="feature-icon">↗</div><h3>Open Liquidity</h3><p>Liquidity and ownership states remain inspectable through public explorers.</p><em>VERIFIABLE</em></article>
+      </div>
+    </section>
+
+    <section class="manifesto shell reveal">
+      <div class="manifesto-orb"><span>4</span></div>
+      <div><p class="kicker">CULTURE IS THE UTILITY</p><h2>Not another token page.<br>A living meme machine.</h2></div>
+      <p>Fourmeme is built around a simple belief: the strongest networks begin as shared jokes and become shared infrastructure.</p>
+    </section>
+
+    <section class="section shell" id="roadmap">
+      <div class="roadmap-head reveal"><p class="kicker">FLIGHT PLAN</p><h2>From spark to orbit.</h2></div>
+      <div class="timeline">
+        <article class="reveal active"><span>PHASE 01</span><h3>Ignition</h3><p>Identity, public website and community formation.</p></article>
+        <article class="reveal"><span>PHASE 02</span><h3>Genesis</h3><p>Verified token contract and transparent launch parameters.</p></article>
+        <article class="reveal"><span>PHASE 03</span><h3>Velocity</h3><p>Liquidity, creator tools and ecosystem integrations.</p></article>
+        <article class="reveal"><span>PHASE 04</span><h3>Orbit</h3><p>Community governance and permissionless expansion.</p></article>
+      </div>
+    </section>
+
+    <section class="section faq shell" id="faq">
+      <div class="faq-title reveal"><p class="kicker">SIGNAL CHECK</p><h2>Frequently asked.</h2></div>
+      <div class="faq-list">
+        <details class="reveal"><summary>What network does Fourmeme use?<span>+</span></summary><p>Fourmeme is designed for BNB Smart Chain mainnet, chain ID 56. The wallet button will offer to switch compatible EVM wallets to BNB Chain.</p></details>
+        <details class="reveal"><summary>How does purchasing work?<span>+</span></summary><p>Select a BNB amount and confirm the transfer in your wallet. The wallet clearly displays the recipient, amount and network before anything is submitted.</p></details>
+        <details class="reveal"><summary>Are the displayed metrics real?<span>+</span></summary><p>Yes: this version deliberately avoids simulated fundraising totals. Future live values should be read directly from the deployed contract or a verifiable indexer.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell">
+    <a class="brand" href="#top"><span class="brand-mark">4M</span><span>FOURMEME</span></a>
+    <p>Internet culture, settled on BNB Chain.</p>
+    <span>© 2026 FOURMEME</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
